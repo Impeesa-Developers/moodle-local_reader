@@ -1,0 +1,23 @@
+/* local_escuchar. Copyright 2026 Impeesa Developers (https://github.com/Impeesa-Developers). GNU GPL v3 or later.
+ * Los colores salen de las variables del tema de Moodle: siguen su color de marca y su modo claro u oscuro. */
+#esc-barra{position:sticky;top:68px;z-index:900;background:var(--bs-tertiary-bg,#f8f9fa);color:var(--bs-body-color,#1d2125);border:1px solid var(--bs-border-color,#dee2e6);border-radius:var(--bs-border-radius-lg,8px);padding:10px 12px;margin:0 0 18px;box-shadow:0 2px 8px #0002}
+#esc-barra .esc-fila{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+#esc-barra button{min-height:44px}
+#esc-barra #esc-play{font-size:1.1rem;min-width:140px}
+#esc-barra #esc-info{margin-left:auto;min-width:44px;padding:6px}
+#esc-barra label{margin:0;display:flex;gap:6px;align-items:center}
+#esc-barra select{min-height:40px;width:auto;max-width:210px}
+#esc-ajustes{margin-top:10px}
+#esc-ajustes[hidden],#esc-creditos[hidden],#esc-dibujo[hidden],#esc-ver[hidden]{display:none!important}
+#esc-creditos{margin:8px 0 0;font-size:.875rem}
+#esc-linea{height:6px;border-radius:3px;background:var(--bs-secondary-bg,#e9ecef);margin-top:10px;overflow:hidden}
+#esc-linea i{display:block;height:100%;width:0;background:var(--bs-primary,#0f6cbf)}
+#esc-estado:empty{display:none}
+#esc-estado{margin:8px 0 0}
+.esc-activo .esc-u{cursor:pointer}
+.esc-ya{background:var(--bs-primary-bg-subtle,#cfe2f2)!important;color:var(--bs-emphasis-color,#000)!important;box-shadow:0 0 0 5px var(--bs-primary-bg-subtle,#cfe2f2);border-radius:4px}
+#esc-dibujo{position:fixed;right:16px;bottom:84px;z-index:890;width:290px;max-width:calc(100vw - 32px);background:#fff;border:1px solid var(--bs-border-color,#dee2e6);border-radius:var(--bs-border-radius-lg,8px);padding:8px;box-shadow:0 4px 16px #0004}
+#esc-dibujo figure{margin:0!important}
+#esc-dibujo svg,#esc-dibujo img{display:block;width:100%;height:auto;max-height:50vh}
+@media(max-width:767px){#esc-barra{padding:8px}#esc-barra #esc-atras span,#esc-barra #esc-sig span{display:none}#esc-barra .esc-fila{gap:6px}#esc-barra #esc-play{flex:1 1 auto;min-width:0;padding:6px 8px;font-size:1rem}#esc-barra .esc-fila>button{padding:6px 10px}#esc-dibujo{width:240px}#esc-dibujo svg,#esc-dibujo img{max-height:32vh}}
+@media print{#esc-barra,#esc-dibujo{display:none}}
